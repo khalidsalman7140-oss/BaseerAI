@@ -1,0 +1,9 @@
+{
+  "postgresql_version": "16 (local sandbox; Render configured for 17, not platform-tested)",
+  "health": true,
+  "secure_cookie": true,
+  "settings_roundtrip": true,
+  "real_ocr_and_record_write": true,
+  "delete_cascade": true,
+  "production_test": true
+}

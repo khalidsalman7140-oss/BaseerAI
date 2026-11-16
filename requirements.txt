@@ -1,0 +1,12 @@
+fastapi==0.163.1
+starlette==1.10.0
+uvicorn==0.54.0
+python-multipart==0.0.33
+SQLAlchemy==2.1.8
+psycopg[binary]==3.3.9
+httpx==0.28.1
+Pillow==13.0.0
+opencv-python-headless==5.0.0.93
+numpy==2.5.4
+pytesseract==0.3.13
+python-dotenv==1.2.4

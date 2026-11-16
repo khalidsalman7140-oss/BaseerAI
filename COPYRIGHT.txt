@@ -1,0 +1,10 @@
+Copyright © 2026 Khaled Ahmad Masad Salman. All rights reserved.
+
+Baseer AI / بصير AI
+Owner: خالد أحمد مسعد سلمان
+
+حقوق العناصر الأصلية التي أُنشئت خصيصًا لهذا المشروع محفوظة للمالك بالقدر الذي تسمح به القوانين المعمول بها وشروط الأدوات والخدمات المستخدمة. لا يقرر هذا الإشعار ملكية حقوق لا تنشأ قانونًا، ولا ينقل حقوق مكتبات أو نماذج أو أصوات أو بيانات أو خدمات الغير.
+
+No public redistribution, sublicensing or transfer of this proprietary project's original code is authorized by this notice. The owner may run, modify and deploy their project subject to applicable third-party licenses and service terms. Third-party components retain their own copyrights and licenses; see THIRD_PARTY_LICENSES.md and licenses/.
+
+لم ينشر هذا المشروع في مستودع عام أو حساب آخر ضمن عملية التسليم.

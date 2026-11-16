@@ -1,0 +1,22 @@
+{
+  "home": {
+    "violations": [],
+    "passes": 22,
+    "incomplete": 1
+  },
+  "settings": {
+    "violations": [],
+    "passes": 18,
+    "incomplete": 1
+  },
+  "help": {
+    "violations": [],
+    "passes": 15,
+    "incomplete": 1
+  },
+  "history": {
+    "violations": [],
+    "passes": 15,
+    "incomplete": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "frontend_backend_connected": true,
+  "synthetic_camera_capture": true,
+  "capture_to_ocr_api_to_result": true,
+  "upload_real_ocr": true,
+  "history_roundtrip": true,
+  "service_worker_registered": true,
+  "offline_shell_no_analysis": true,
+  "mobile_viewport_no_horizontal_overflow": true,
+  "javascript_errors": []
+}

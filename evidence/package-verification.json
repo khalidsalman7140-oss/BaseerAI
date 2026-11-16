@@ -1,0 +1,10 @@
+{
+  "extracted_archive_launch_linux": true,
+  "installed_own_virtualenv": true,
+  "health": true,
+  "frontend": true,
+  "real_ocr_api": true,
+  "shutdown": true,
+  "windows_bat": "not tested; Windows unavailable",
+  "render": "not deployed"
+}
