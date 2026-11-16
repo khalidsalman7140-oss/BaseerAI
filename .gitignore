@@ -1,6 +1,7 @@
 .env
 .env.*
 !.env.example
+<<<<<<< HEAD
 .local_secret
 .venv/
 venv/
@@ -16,3 +17,12 @@ tessdata/*.traineddata
 frontend/dist/
 artifacts/
 *.zip
+=======
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+*.pem
+*.key
+>>>>>>> e13145515d6b77d91283ae2ecf114ccf6a93297e
